@@ -1,0 +1,9 @@
+@use "../utilities/mixins" as *;
+
+.imagenLogo {
+    width: 18rem;
+
+    @include adaptado-a("tablet") {
+        width: 27rem;
+    }
+}
