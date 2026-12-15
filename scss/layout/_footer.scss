@@ -22,6 +22,11 @@
 .footer {
     @include flex(column, space-between, center);
     gap: 1.5rem;
+
+    @include adaptado-a("desktop") {
+        flex-direction: row;
+        gap: 1rem;
+    }
 }
 
 .rotacion {
@@ -37,13 +42,5 @@
 
     to {
         transform: rotate(360deg);
-    }
-}
-
-@media (min-width: 1024px) {
-
-    .footer {
-        flex-direction: row;
-        gap: 1rem;
     }
 }

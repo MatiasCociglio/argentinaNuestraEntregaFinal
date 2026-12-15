@@ -120,19 +120,53 @@
 .article {
   padding: 0.75rem;
 }
+@media (min-width: 768px) {
+  .article {
+    padding: 20px;
+  }
+}
 
-.video,
+.video {
+  width: 16rem;
+}
+@media (min-width: 768px) {
+  .video {
+    padding: 20px;
+    width: 31rem;
+  }
+}
+
 .videoGrande {
   width: 16rem;
 }
+@media (min-width: 768px) {
+  .videoGrande {
+    padding: 20px;
+    width: 18rem;
+  }
+}
 
-.imagen,
+.imagen {
+  width: 15rem;
+}
+@media (min-width: 768px) {
+  .imagen {
+    width: 42rem;
+  }
+}
+
 .imagenComidas {
   width: 15rem;
 }
 
 .figure {
   margin-bottom: 0.9rem;
+}
+@media (min-width: 768px) {
+  .figure {
+    margin-bottom: 0;
+    padding: 20px;
+  }
 }
 
 .mainUl {
@@ -143,6 +177,11 @@
   gap: 1.2rem;
   list-style-type: none;
 }
+@media (min-width: 768px) {
+  .mainUl {
+    gap: 1.5rem;
+  }
+}
 
 /* Grid */
 .layoutGridBootstrap {
@@ -151,6 +190,23 @@
   grid-template-rows: 0.4fr 0.8fr 0.075fr 2.6fr 0.4fr 0.35fr;
   grid-template-areas: "seccion1" "seccion2" "carousel" "seccion3" "middleCard" "card";
   gap: 0.3rem;
+}
+@media (min-width: 768px) {
+  .layoutGridBootstrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
+    grid-template-areas: "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard vacio card";
+    gap: 1rem;
+  }
+}
+@media (min-width: 1024px) {
+  .layoutGridBootstrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
+    grid-template-areas: "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard card card";
+  }
 }
 
 .seccion1 {
@@ -185,6 +241,25 @@
   gap: 0.4rem;
   padding: 20px;
 }
+@media (min-width: 768px) {
+  .contenedorGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 0.3fr repeat(2, 1fr);
+    grid-template-areas: "fila1 fila1" "celda1 celda2" "celda3 celda4";
+    gap: 1rem;
+    padding: 20px;
+    margin-bottom: 0.3rem;
+  }
+}
+@media (min-width: 1024px) {
+  .contenedorGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 0.05fr 1fr;
+    grid-template-areas: "fila1 fila1 fila1 fila1" "celda1 celda2 celda3 celda4";
+  }
+}
 
 .gridFila1 {
   grid-area: fila1;
@@ -206,68 +281,15 @@
   grid-area: celda4;
 }
 
-@media (min-width: 768px) {
-  .mainUl {
-    gap: 1.5rem;
-  }
-  .article {
-    padding: 20px;
-  }
-  .figure {
-    margin-bottom: 0;
-    padding: 20px;
-  }
-  .imagen {
-    width: 42rem;
-  }
-  .video {
-    padding: 20px;
-    width: 31rem;
-  }
-  .videoGrande {
-    padding: 20px;
-    width: 18rem;
-  }
-  .layoutGridBootstrap {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
-    grid-template-areas: "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard vacio card";
-    gap: 1rem;
-  }
-  .contenedorGrid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: 0.3fr repeat(2, 1fr);
-    grid-template-areas: "fila1 fila1" "celda1 celda2" "celda3 celda4";
-    gap: 1rem;
-    padding: 20px;
-    margin-bottom: 0.3rem;
-  }
-}
-@media (min-width: 1024px) {
-  .layoutGridBootstrap {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
-    grid-template-areas: "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard card card";
-  }
-  .contenedorGrid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: 0.05fr 1fr;
-    grid-template-areas: "fila1 fila1 fila1 fila1" "celda1 celda2 celda3 celda4";
-  }
-}
 .imagenLogo {
   width: 18rem;
 }
-
 @media (min-width: 768px) {
   .imagenLogo {
     width: 27rem;
   }
 }
+
 /* Enlaces Redes */
 .enlaceRedes {
   transition: background-color 0.5s ease-out;
@@ -290,6 +312,12 @@
   align-items: center;
   gap: 1.5rem;
 }
+@media (min-width: 1024px) {
+  .footer {
+    flex-direction: row;
+    gap: 1rem;
+  }
+}
 
 .rotacion:hover {
   animation: rotar 0.7s ease-out;
@@ -301,12 +329,6 @@
   }
   to {
     transform: rotate(360deg);
-  }
-}
-@media (min-width: 1024px) {
-  .footer {
-    flex-direction: row;
-    gap: 1rem;
   }
 }
 /* Boton */
@@ -340,7 +362,6 @@
   background-color: #ff0000;
   color: #ffffff;
 }
-
 @media (min-width: 768px) {
   .bootsCard {
     width: 20.5rem;

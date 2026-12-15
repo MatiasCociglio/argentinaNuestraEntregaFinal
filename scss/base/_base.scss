@@ -128,15 +128,40 @@
 .article {
     padding: 0.75rem;
     @extend %flex-form;
+
+    @include adaptado-a("tablet") {
+        padding: $padding-px;
+    }
 }
 
-.video,
+.video {
+    width: 16rem;
+
+    @include adaptado-a("tablet") {
+        padding: $padding-px;
+        width: 31rem;
+    }
+}
+
 .videoGrande {
     width: 16rem;
+
+    @include adaptado-a("tablet") {
+        padding: $padding-px;
+        width: 18rem;
+    }
 }
 
 
-.imagen,
+.imagen {
+    width: 15rem;
+
+    @include adaptado-a("tablet") {
+        width: 42rem
+    }
+}
+
+
 .imagenComidas {
     width: 15rem;
 }
@@ -144,6 +169,11 @@
 
 .figure {
     margin-bottom: 0.9rem;
+
+    @include adaptado-a("tablet") {
+        margin-bottom: 0;
+        padding: $padding-px;
+    }
 }
 
 
@@ -151,6 +181,10 @@
     @include flex(column, space-between, center);
     gap: 1.2rem;
     list-style-type: none;
+
+    @include adaptado-a("tablet") {
+        gap: 1.5rem;
+    }
 }
 
 /* Grid */
@@ -160,6 +194,15 @@
 .layoutGridBootstrap {
     @include grid(1fr, 0.4fr 0.8fr 0.075fr 2.6fr 0.4fr 0.35fr, "seccion1" "seccion2" "carousel" "seccion3" "middleCard" "card");
     gap: 0.3rem;
+
+    @include adaptado-a("tablet") {
+        @include grid (repeat(3, 1fr), 0.2fr 0.1fr 2fr 0.3fr, "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard vacio card");
+        gap: 1rem;
+    }
+
+    @include adaptado-a("desktop") {
+        @include grid(repeat(3, 1fr), 0.2fr 0.1fr 2fr 0.3fr, "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard card card");
+    }
 }
 
 .seccion1 {
@@ -190,6 +233,17 @@
     @include grid(1fr, 0.1fr 0.7fr 0.6fr 0.5fr 0.5fr, "fila1" "celda1" "celda2" "celda3" "celda4");
     gap: 0.4rem;
     padding: $padding-px;
+
+    @include adaptado-a("tablet") {
+        @include grid(repeat(2, 1fr), 0.3fr repeat(2, 1fr), "fila1 fila1" "celda1 celda2" "celda3 celda4");
+        gap: 1rem;
+        padding: $padding-px;
+        margin-bottom: 0.3rem;
+    }
+
+    @include adaptado-a("desktop") {
+        @include grid(repeat(4, 1fr), 0.05fr 1fr, "fila1 fila1 fila1 fila1" "celda1 celda2 celda3 celda4");
+    }
 }
 
 .gridFila1 {
@@ -211,62 +265,4 @@
 
 .gridCelda4 {
     grid-area: celda4;
-}
-
-@media (min-width: 768px) {
-
-
-    .mainUl {
-        gap: 1.5rem;
-    }
-
-    .article {
-        padding: $padding-px;
-    }
-
-    .figure {
-        margin-bottom: 0;
-        padding: $padding-px;
-    }
-
-    .imagen {
-        width: 42rem;
-    }
-
-    .video {
-        padding: $padding-px;
-        width: 31rem;
-    }
-
-    .videoGrande {
-        padding: $padding-px;
-        width: 18rem;
-    }
-
-
-
-    .layoutGridBootstrap {
-        @include grid (repeat(3, 1fr), 0.2fr 0.1fr 2fr 0.3fr, "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard vacio card");
-        gap: 1rem;
-    }
-
-    .contenedorGrid {
-        @include grid(repeat(2, 1fr), 0.3fr repeat(2, 1fr), "fila1 fila1" "celda1 celda2" "celda3 celda4");
-        gap: 1rem;
-        padding: $padding-px;
-        margin-bottom: 0.3rem;
-    }
-}
-
-
-@media (min-width: 1024px) {
-
-    .layoutGridBootstrap {
-        @include grid(repeat(3, 1fr), 0.2fr 0.1fr 2fr 0.3fr, "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard card card");
-    }
-
-
-    .contenedorGrid {
-        @include grid(repeat(4, 1fr), 0.05fr 1fr, "fila1 fila1 fila1 fila1" "celda1 celda2 celda3 celda4");
-    }
 }
