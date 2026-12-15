@@ -12,6 +12,22 @@
     grid-template-areas: $areas;
 }
 
+
+@mixin adaptado-a($dispositivo) {
+    @if $dispositivo =="tablet" {
+        @media (min-width: 768px) {
+            @content;
+        }
+    }
+
+    @else if $dispositivo =="desktop" {
+        @media (min-width: 1024px) {
+            @content;
+        }
+    }
+}
+
+
 %flex-form {
     display: flex;
     flex-direction: column;
