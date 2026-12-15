@@ -1,0 +1,49 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* Enlaces Redes */
+.enlaceRedes {
+    transition: background-color $transition-time ease-out;
+    border-radius: 20rem;
+}
+
+
+.enlaceRedes:focus,
+.enlaceRedes:hover {
+    background-color: $color-hover-focus;
+}
+
+
+.enlaceRedes:active {
+    background-color: $color-active;
+}
+
+
+.footer {
+    @include flex(column, space-between, center);
+    gap: 1.5rem;
+}
+
+.rotacion {
+    &:hover {
+        animation: rotar 0.7s ease-out;
+    }
+}
+
+@keyframes rotar {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .footer {
+        flex-direction: row;
+        gap: 1rem;
+    }
+}

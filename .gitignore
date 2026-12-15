@@ -1,0 +1,10 @@
+# Dependencias instaladas
+node_modules/
+
+# Mapas de compilación de Sass
+*.css.map
+
+# Entorno de VS Code y archivos del sistema
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,272 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+/* Estilos Generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    color: $color-principal;
+    background: $gradient-color;
+}
+
+
+/* Titulos */
+.h1 {
+    font-weight: 700;
+    font-size: $font-rem*10;
+}
+
+.h2 {
+    font-weight: 628;
+    font-size: $font-rem*9;
+}
+
+.h3 {
+    font-weight: 586;
+    font-size: $font-rem*8;
+}
+
+.h4 {
+    font-weight: 544;
+    font-size: $font-rem*7;
+}
+
+.h5 {
+    font-weight: 502;
+    font-size: $font-rem*6;
+}
+
+.h6 {
+    font-weight: 460;
+    font-size: $font-rem*5;
+}
+
+/* Parrafos */
+.p {
+    font-weight: 400;
+    font-size: $font-rem*4;
+}
+
+/* Enlaces */
+.enlace {
+    color: $color-principal;
+    transition: color $transition-time ease-out;
+
+    &:visited {
+        color: $color-visited;
+    }
+
+    &:hover,
+    &:focus {
+        color: $color-hover-focus;
+    }
+
+    &:active {
+        color: $color-active;
+    }
+}
+
+.animacion {
+    &:hover {
+        animation: sombra $transition-time ease-out both;
+    }
+}
+
+
+@keyframes sombra {
+    from {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(0, 0, 0, 1);
+    }
+}
+
+.elevacion {
+    animation: elevar 0.4s ease-out both;
+}
+
+@keyframes elevar {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+.escalamiento {
+    &:hover {
+        animation: escalar 0.4s ease-out both;
+    }
+
+}
+
+@keyframes escalar {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.1);
+    }
+}
+
+
+.section {
+    padding: $padding-px;
+    margin-bottom: 0.3rem;
+    @extend %flex-form;
+}
+
+.article {
+    padding: 0.75rem;
+    @extend %flex-form;
+}
+
+.video,
+.videoGrande {
+    width: 16rem;
+}
+
+
+.imagen,
+.imagenComidas {
+    width: 15rem;
+}
+
+
+.figure {
+    margin-bottom: 0.9rem;
+}
+
+
+.mainUl {
+    @include flex(column, space-between, center);
+    gap: 1.2rem;
+    list-style-type: none;
+}
+
+/* Grid */
+
+
+
+.layoutGridBootstrap {
+    @include grid(1fr, 0.4fr 0.8fr 0.075fr 2.6fr 0.4fr 0.35fr, "seccion1" "seccion2" "carousel" "seccion3" "middleCard" "card");
+    gap: 0.3rem;
+}
+
+.seccion1 {
+    grid-area: seccion1;
+}
+
+.seccion2 {
+    grid-area: seccion2;
+}
+
+.seccion3 {
+    grid-area: seccion3;
+}
+
+.gridCarousel {
+    grid-area: carousel;
+}
+
+.middleCard {
+    grid-area: middleCard;
+}
+
+.gridCard {
+    grid-area: card;
+}
+
+.contenedorGrid {
+    @include grid(1fr, 0.1fr 0.7fr 0.6fr 0.5fr 0.5fr, "fila1" "celda1" "celda2" "celda3" "celda4");
+    gap: 0.4rem;
+    padding: $padding-px;
+}
+
+.gridFila1 {
+    grid-area: fila1;
+}
+
+
+.gridCelda1 {
+    grid-area: celda1;
+}
+
+.gridCelda2 {
+    grid-area: celda2;
+}
+
+.gridCelda3 {
+    grid-area: celda3;
+}
+
+.gridCelda4 {
+    grid-area: celda4;
+}
+
+@media (min-width: 768px) {
+
+
+    .mainUl {
+        gap: 1.5rem;
+    }
+
+    .article {
+        padding: $padding-px;
+    }
+
+    .figure {
+        margin-bottom: 0;
+        padding: $padding-px;
+    }
+
+    .imagen {
+        width: 42rem;
+    }
+
+    .video {
+        padding: $padding-px;
+        width: 31rem;
+    }
+
+    .videoGrande {
+        padding: $padding-px;
+        width: 18rem;
+    }
+
+
+
+    .layoutGridBootstrap {
+        @include grid (repeat(3, 1fr), 0.2fr 0.1fr 2fr 0.3fr, "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard vacio card");
+        gap: 1rem;
+    }
+
+    .contenedorGrid {
+        @include grid(repeat(2, 1fr), 0.3fr repeat(2, 1fr), "fila1 fila1" "celda1 celda2" "celda3 celda4");
+        gap: 1rem;
+        padding: $padding-px;
+        margin-bottom: 0.3rem;
+    }
+}
+
+
+@media (min-width: 1024px) {
+
+    .layoutGridBootstrap {
+        @include grid(repeat(3, 1fr), 0.2fr 0.1fr 2fr 0.3fr, "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard card card");
+    }
+
+
+    .contenedorGrid {
+        @include grid(repeat(4, 1fr), 0.05fr 1fr, "fila1 fila1 fila1 fila1" "celda1 celda2 celda3 celda4");
+    }
+}

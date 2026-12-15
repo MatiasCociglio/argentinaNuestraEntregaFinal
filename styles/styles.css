@@ -1,0 +1,355 @@
+/* Tipografia de Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+.body {
+  font-family: "Roboto", sans-serif;
+}
+
+.section, .article {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* Estilos Generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  color: #000000;
+  background: linear-gradient(90deg, #ffffff 35%, #add8e6 100%);
+}
+
+/* Titulos */
+.h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+.h2 {
+  font-weight: 628;
+  font-size: 2.25rem;
+}
+
+.h3 {
+  font-weight: 586;
+  font-size: 2rem;
+}
+
+.h4 {
+  font-weight: 544;
+  font-size: 1.75rem;
+}
+
+.h5 {
+  font-weight: 502;
+  font-size: 1.5rem;
+}
+
+.h6 {
+  font-weight: 460;
+  font-size: 1.25rem;
+}
+
+/* Parrafos */
+.p {
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+/* Enlaces */
+.enlace {
+  color: #000000;
+  transition: color 0.5s ease-out;
+}
+.enlace:visited {
+  color: #800080;
+}
+.enlace:hover, .enlace:focus {
+  color: #008000;
+}
+.enlace:active {
+  color: #ff0000;
+}
+
+.animacion:hover {
+  animation: sombra 0.5s ease-out both;
+}
+
+@keyframes sombra {
+  from {
+    text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  }
+  to {
+    text-shadow: 0 0 20px rgb(0, 0, 0);
+  }
+}
+.elevacion {
+  animation: elevar 0.4s ease-out both;
+}
+
+@keyframes elevar {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-20px);
+  }
+}
+.escalamiento:hover {
+  animation: escalar 0.4s ease-out both;
+}
+
+@keyframes escalar {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+.section {
+  padding: 20px;
+  margin-bottom: 0.3rem;
+}
+
+.article {
+  padding: 0.75rem;
+}
+
+.video,
+.videoGrande {
+  width: 16rem;
+}
+
+.imagen,
+.imagenComidas {
+  width: 15rem;
+}
+
+.figure {
+  margin-bottom: 0.9rem;
+}
+
+.mainUl {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.2rem;
+  list-style-type: none;
+}
+
+/* Grid */
+.layoutGridBootstrap {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.4fr 0.8fr 0.075fr 2.6fr 0.4fr 0.35fr;
+  grid-template-areas: "seccion1" "seccion2" "carousel" "seccion3" "middleCard" "card";
+  gap: 0.3rem;
+}
+
+.seccion1 {
+  grid-area: seccion1;
+}
+
+.seccion2 {
+  grid-area: seccion2;
+}
+
+.seccion3 {
+  grid-area: seccion3;
+}
+
+.gridCarousel {
+  grid-area: carousel;
+}
+
+.middleCard {
+  grid-area: middleCard;
+}
+
+.gridCard {
+  grid-area: card;
+}
+
+.contenedorGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.1fr 0.7fr 0.6fr 0.5fr 0.5fr;
+  grid-template-areas: "fila1" "celda1" "celda2" "celda3" "celda4";
+  gap: 0.4rem;
+  padding: 20px;
+}
+
+.gridFila1 {
+  grid-area: fila1;
+}
+
+.gridCelda1 {
+  grid-area: celda1;
+}
+
+.gridCelda2 {
+  grid-area: celda2;
+}
+
+.gridCelda3 {
+  grid-area: celda3;
+}
+
+.gridCelda4 {
+  grid-area: celda4;
+}
+
+@media (min-width: 768px) {
+  .mainUl {
+    gap: 1.5rem;
+  }
+  .article {
+    padding: 20px;
+  }
+  .figure {
+    margin-bottom: 0;
+    padding: 20px;
+  }
+  .imagen {
+    width: 42rem;
+  }
+  .video {
+    padding: 20px;
+    width: 31rem;
+  }
+  .videoGrande {
+    padding: 20px;
+    width: 18rem;
+  }
+  .layoutGridBootstrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
+    grid-template-areas: "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard vacio card";
+    gap: 1rem;
+  }
+  .contenedorGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 0.3fr repeat(2, 1fr);
+    grid-template-areas: "fila1 fila1" "celda1 celda2" "celda3 celda4";
+    gap: 1rem;
+    padding: 20px;
+    margin-bottom: 0.3rem;
+  }
+}
+@media (min-width: 1024px) {
+  .layoutGridBootstrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
+    grid-template-areas: "seccion1 seccion2 seccion2" "carousel carousel carousel" "seccion3 seccion3 seccion3" "middleCard card card";
+  }
+  .contenedorGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 0.05fr 1fr;
+    grid-template-areas: "fila1 fila1 fila1 fila1" "celda1 celda2 celda3 celda4";
+  }
+}
+.imagenLogo {
+  width: 18rem;
+}
+
+@media (min-width: 768px) {
+  .imagenLogo {
+    width: 27rem;
+  }
+}
+/* Enlaces Redes */
+.enlaceRedes {
+  transition: background-color 0.5s ease-out;
+  border-radius: 20rem;
+}
+
+.enlaceRedes:focus,
+.enlaceRedes:hover {
+  background-color: #008000;
+}
+
+.enlaceRedes:active {
+  background-color: #ff0000;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.rotacion:hover {
+  animation: rotar 0.7s ease-out;
+}
+
+@keyframes rotar {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (min-width: 1024px) {
+  .footer {
+    flex-direction: row;
+    gap: 1rem;
+  }
+}
+/* Boton */
+.boton {
+  transition: background-color 0.5s ease-out;
+}
+.boton:focus, .boton:hover {
+  background-color: #008000;
+}
+.boton:active {
+  background-color: #ff0000;
+}
+
+/* Boton Card */
+.botonCard {
+  transition: background-color 0.5s ease-out;
+  background-color: #000000;
+  color: #ffffff;
+}
+.botonCard:focus, .botonCard:hover {
+  background-color: #008000;
+  color: #ffffff;
+}
+
+.bootsCard {
+  background: linear-gradient(90deg, #ffffff 35%, #add8e6 100%);
+  width: 19rem;
+  margin: auto;
+}
+.bootsCard .botonCard:active {
+  background-color: #ff0000;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .bootsCard {
+    width: 20.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .bootsCard {
+    width: 22rem;
+  }
+}
+
+/*# sourceMappingURL=styles.css.map */

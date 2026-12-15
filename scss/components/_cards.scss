@@ -1,0 +1,45 @@
+@use "../utilities/variables" as *;
+/* Boton Card */
+
+
+.botonCard {
+    transition: background-color $transition-time ease-out;
+    background-color: $color-principal;
+    color: $color-secundario;
+
+    &:focus,
+    &:hover {
+        background-color: $color-hover-focus;
+        color: $color-secundario;
+    }
+
+}
+
+
+
+.bootsCard {
+    background: $gradient-color;
+    width: 19rem;
+    margin: auto;
+
+    .botonCard {
+        &:active {
+            background-color: $color-active;
+            color: $color-secundario;
+        }
+    }
+}
+
+@media (min-width: 768px) {
+
+    .bootsCard {
+        width: 20.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .bootsCard {
+        width: 22rem;
+    }
+}

@@ -1,0 +1,11 @@
+$color-principal: #000000;
+$color-secundario: #ffffff;
+$color-acento: #add8e6;
+$color-visited: #800080;
+$color-hover-focus: #008000;
+$color-active: #ff0000;
+
+$gradient-color: linear-gradient(90deg, $color-secundario 35%, $color-acento 100%);
+$transition-time: 0.5s;
+$padding-px: 20px;
+$font-rem: 0.25rem;
