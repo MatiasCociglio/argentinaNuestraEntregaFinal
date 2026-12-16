@@ -317,7 +317,7 @@
 }
 
 .rotacion:hover {
-  animation: rotar 0.7s ease-out;
+  animation: rotar 0.7s ease-out none;
 }
 
 @keyframes rotar {

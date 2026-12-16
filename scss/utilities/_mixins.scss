@@ -34,6 +34,10 @@
     transition: $propiedad $tiempo $curva $delay;
 }
 
+@mixin animacion ($nombre, $duracion: $transition-time, $curva: ease-out, $fill-mode: both) {
+    animation: $nombre $duracion $curva $fill-mode;
+}
+
 
 %flex-form {
     display: flex;
