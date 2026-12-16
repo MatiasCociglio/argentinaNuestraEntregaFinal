@@ -1,3 +1,6 @@
+@use "../utilities/variables" as *;
+
+
 @mixin flex($direction, $justify, $align) {
     display: flex;
     flex-direction: $direction;
@@ -25,6 +28,10 @@
             @content;
         }
     }
+}
+
+@mixin transicion ($propiedad: all, $tiempo: $transition-time, $curva: ease-out, $delay: 0) {
+    transition: $propiedad $tiempo $curva $delay;
 }
 
 

@@ -3,20 +3,20 @@
 
 /* Enlaces Redes */
 .enlaceRedes {
-    transition: background-color $transition-time ease-out;
+    @include transicion(background-color);
     border-radius: 20rem;
+
+    &:focus,
+    &:hover {
+        background-color: $color-hover-focus;
+    }
+
+    &:active {
+        background-color: $color-active;
+    }
 }
 
 
-.enlaceRedes:focus,
-.enlaceRedes:hover {
-    background-color: $color-hover-focus;
-}
-
-
-.enlaceRedes:active {
-    background-color: $color-active;
-}
 
 
 .footer {

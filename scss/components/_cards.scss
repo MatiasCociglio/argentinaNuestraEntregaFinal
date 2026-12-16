@@ -4,7 +4,7 @@
 
 
 .botonCard {
-    transition: background-color $transition-time ease-out;
+    @include transicion(background-color);
     background-color: $color-principal;
     color: $color-secundario;
 

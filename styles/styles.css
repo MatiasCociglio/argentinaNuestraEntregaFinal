@@ -64,7 +64,7 @@
 /* Enlaces */
 .enlace {
   color: #000000;
-  transition: color 0.5s ease-out;
+  transition: color 0.5s ease-out 0;
 }
 .enlace:visited {
   color: #800080;
@@ -292,15 +292,12 @@
 
 /* Enlaces Redes */
 .enlaceRedes {
-  transition: background-color 0.5s ease-out;
+  transition: background-color 0.5s ease-out 0;
   border-radius: 20rem;
 }
-
-.enlaceRedes:focus,
-.enlaceRedes:hover {
+.enlaceRedes:focus, .enlaceRedes:hover {
   background-color: #008000;
 }
-
 .enlaceRedes:active {
   background-color: #ff0000;
 }
@@ -333,7 +330,7 @@
 }
 /* Boton */
 .boton {
-  transition: background-color 0.5s ease-out;
+  transition: background-color 0.5s ease-out 0;
 }
 .boton:focus, .boton:hover {
   background-color: #008000;
@@ -344,7 +341,7 @@
 
 /* Boton Card */
 .botonCard {
-  transition: background-color 0.5s ease-out;
+  transition: background-color 0.5s ease-out 0;
   background-color: #000000;
   color: #ffffff;
 }

@@ -54,7 +54,7 @@
 /* Enlaces */
 .enlace {
     color: $color-principal;
-    transition: color $transition-time ease-out;
+    @include transicion(color);
 
     &:visited {
         color: $color-visited;

@@ -1,8 +1,9 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 /* Boton */
 .boton {
-    transition: background-color $transition-time ease-out;
+    @include transicion(background-color);
 
     &:focus,
     &:hover {
