@@ -1,0 +1,12 @@
+@use "../utilities/mixins" as *;
+
+.listaNav {
+
+    @include adaptado-a("tablet") {
+        gap: 0.4rem;
+    }
+
+    @include adaptado-a("desktop") {
+        gap: 1.65rem;
+    }
+}

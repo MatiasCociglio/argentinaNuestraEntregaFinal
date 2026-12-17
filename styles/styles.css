@@ -311,6 +311,17 @@
   }
 }
 
+@media (min-width: 768px) {
+  .listaNav {
+    gap: 0.4rem;
+  }
+}
+@media (min-width: 1024px) {
+  .listaNav {
+    gap: 1.65rem;
+  }
+}
+
 /* Enlaces Redes */
 .enlaceRedes {
   transition: background-color 0.5s ease-out 0;
