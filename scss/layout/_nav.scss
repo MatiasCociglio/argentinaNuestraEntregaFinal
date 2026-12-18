@@ -1,6 +1,11 @@
 @use "../utilities/mixins" as *;
 
 .listaNav {
+    .enlace {
+        &[aria-current="page"] {
+            font-weight: bold;
+        }
+    }
 
     @include adaptado-a("tablet") {
         gap: 0.4rem;

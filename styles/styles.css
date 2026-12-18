@@ -311,6 +311,9 @@
   }
 }
 
+.listaNav .enlace[aria-current=page] {
+  font-weight: bold;
+}
 @media (min-width: 768px) {
   .listaNav {
     gap: 0.4rem;
