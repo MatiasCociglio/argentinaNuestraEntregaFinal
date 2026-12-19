@@ -30,7 +30,7 @@
     }
 }
 
-@mixin transicion ($propiedad: all, $tiempo: $transition-time, $curva: ease-out, $delay: 0) {
+@mixin transicion ($propiedad: all, $tiempo: $transition-time, $curva: ease-out, $delay: 0s) {
     transition: $propiedad $tiempo $curva $delay;
 }
 
