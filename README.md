@@ -13,7 +13,8 @@ Proyecto web dedicado a difundir la identidad cultural, geográfica e histórica
 Para compilar los estilos de Sass a CSS, ejecutá:
 
 ```bash
-sass --watch ./scss/main.scss ./styles/styles.css       
+sass --watch ./scss/main.scss ./styles/styles.css
+```
 
 ## Github Pages
 https://matiascociglio.github.io/argentinaNuestraEntregaFinal/
