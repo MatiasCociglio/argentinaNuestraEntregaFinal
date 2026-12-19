@@ -30,6 +30,8 @@
 }
 
 .rotacion {
+    cursor: default;
+
     &:hover {
         @include animacion(rotar, 0.7s, ease-out, none);
     }
