@@ -20,7 +20,7 @@
 
 .bootsCard {
     background: $gradient-color;
-    width: 19rem;
+    width: 16.7rem;
     margin: auto;
 
     .botonCard {
@@ -31,7 +31,7 @@
     }
 
     @include adaptado-a("tablet") {
-        width: 20.5rem;
+        width: 18rem;
     }
 
     @include adaptado-a("desktop") {

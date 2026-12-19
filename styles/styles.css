@@ -387,7 +387,7 @@
 
 .bootsCard {
   background: linear-gradient(90deg, #ffffff 35%, #add8e6 100%);
-  width: 19rem;
+  width: 16.7rem;
   margin: auto;
 }
 .bootsCard .botonCard:active {
@@ -396,7 +396,7 @@
 }
 @media (min-width: 768px) {
   .bootsCard {
-    width: 20.5rem;
+    width: 18rem;
   }
 }
 @media (min-width: 1024px) {
